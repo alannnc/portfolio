@@ -1,40 +1,7 @@
-# My Portfolio
+# Alan Castro’s portfolio
 
-Welcome to my portfolio, a showcase of my work and skills. This project is built with Next.js and features various web development projects and personal information.
+The homepage and project archive for alannnc.com use Next.js, React and locally bundled fonts.
 
-## Tech Stack
+With Node.js 22 installed, run `npm ci` and `npm run dev`. Open http://localhost:3000.
 
-- **Frontend**: [Next.js](https://nextjs.org/), [React](https://reactjs.org/), [Tailwind CSS](https://tailwindcss.com/)
-- **Version Control**: [Git](https://git-scm.com/)
-- **Deployment**: [Vercel](https://vercel.com/)
-- **UI LIB** [FlowBite](https://flowbite.com/), [Radix](https://radix.ui)
-
-## Getting Started
-
-To run this project locally, follow these steps:
-
-1. **Clone the Repository**
-
-   ```bash
-   git clone https://github.com/alannnc/portfolio.git
-   Install Dependencies
-   ```
-
-bash
-Copy code
-cd your-portfolio
-npm install
-Run the Development Server
-
-bash
-Copy code
-npm run dev
-Open Your Browser
-
-Visit http://localhost:3000 to see your portfolio.
-
-Usage
-Feel free to modify this portfolio to showcase your own projects and skills. You can update the content and styling as needed.
-
-License
-This project is licensed under the MIT License - see the LICENSE file for details.
+Project entries live in `src/app/portfolio/projects.ts`. Run `npm run lint`, `npm run typecheck` and `npm run build` to check changes.
